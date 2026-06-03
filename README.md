@@ -47,7 +47,10 @@ The deployment includes installing required tools, provisioning an EKS cluster, 
 ![WordPress Setup](screenshots/wordpress_setup.png)
 
 ## Results
-*To be completed.*
+Successfully deployed a WordPress microservice on Amazon EKS using Helm. The cluster provisioned with 2 worker nodes and WordPress was accessible via an AWS load balancer URL. A Horizontal Pod Autoscaler (HPA) was configured to scale between 1-5 replicas based on CPU utilization. Note: The metrics server encountered an API availability issue on EKS which prevented live CPU metrics from displaying, but the HPA configuration and autoscaling policy were successfully applied.
 
 ## Lessons Learned
-*To be completed.*
+- Helm simplifies Kubernetes deployments by packaging all resources into a single chart
+- EKS manages the Kubernetes control plane automatically, reducing operational overhead
+- HPA requires a working metrics server to trigger autoscaling based on CPU/memory
+- The metrics server on EKS can require additional configuration compared to Minikube
