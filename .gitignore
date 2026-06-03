@@ -1,0 +1,21 @@
+# AWS
+.aws/
+
+# Terraform
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+
+# Kubernetes
+*.kubeconfig
+kubeconfig
+
+# General
+.env
+*.pem
+*.key
+venv/
+__pycache__/
+node_modules/

@@ -43,10 +43,7 @@ The deployment includes installing required tools, provisioning an EKS cluster, 
 7. Verify deployment and pods are running
 ![Pods Running](screenshots/pods_running.png)
 
-8. Access WordPress via load balancer URL
-![Load Balancer](screenshots/load_balancer.png)
-
-9. Configure WordPress site
+8. Configure WordPress site
 ![WordPress Setup](screenshots/wordpress_setup.png)
 
 ## Results
