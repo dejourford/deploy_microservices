@@ -25,6 +25,7 @@ The deployment includes installing required tools, provisioning an EKS cluster, 
 1. Install required tools (kubectl, eksctl, Helm)
 
 2. Configure AWS CLI credentials
+<br>
 ![AWS CLI Config](screenshots/aws_cli.png)
 
 3. Provision EKS cluster using eksctl
